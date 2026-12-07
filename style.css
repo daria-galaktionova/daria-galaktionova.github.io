@@ -90,7 +90,7 @@ body{--screen:max(850px,100svh)}
 .badge svg{height:13px;width:13px}
 .project-image{border-radius:16px;background:linear-gradient(118deg,#252525,#030303);aspect-ratio:373/213;position:relative;display:grid;place-items:center;overflow:hidden;margin-top:auto}
 .project-image.messenger img{width:105%;height:130%}
-.project-image.payments img{width:74%;height:110%;top:0}
+.project-image.payments img{width:74%;height:110%;top:0;left:10.2%;object-position:center top}
 .project-image.estimate img{width:71%}
 .project-image.saas img{width:105%;height:180%}
 .project-image:is(.project,.food,.tasks,.music) img{object-fit:cover}
@@ -205,7 +205,6 @@ body{--screen:max(850px,100svh)}
   .card-title h2{font-size:26px}
   .card-title .badge{font-size:11px}
   .project-image{aspect-ratio:3/2}
-  .project-image.payments img{left:10.2%;object-position:center top}
   .three-columns{display:flex;flex-direction:column;gap:20px}
   .about-layout,.case-screen{padding:20px 20px 38px;min-height:0}
   .about-layout{font-size:16px;letter-spacing:normal}
