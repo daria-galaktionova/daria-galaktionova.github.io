@@ -205,6 +205,7 @@ body{--screen:max(850px,100svh)}
   .card-title h2{font-size:26px}
   .card-title .badge{font-size:11px}
   .project-image{aspect-ratio:3/2}
+  .project-image.payments img{left:10.2%;object-position:center top}
   .three-columns{display:flex;flex-direction:column;gap:20px}
   .about-layout,.case-screen{padding:20px 20px 38px;min-height:0}
   .about-layout{font-size:16px;letter-spacing:normal}
@@ -226,9 +227,10 @@ body{--screen:max(850px,100svh)}
   .case-layout h1{font-size:27px}
   .case-screen h2{font-size:25px;margin-bottom:16px}
   .case-intro dl{margin:32px 0 40px}
-  .case-hero img{aspect-ratio:1/1.08;object-fit:contain;background:linear-gradient(100deg,#262626,#090909)}
   .case-problem,.case-outcome{align-self:auto}
-  .case-results{padding-top:0}
+  .case-results{padding-top:0;row-gap:0}
+  .case-results>.case-testing{margin-top:20px}
+  .case-outcome>.dash-list{margin-top:0}
   footer{min-height:414px}
   footer nav{display:grid;gap:12px}
 }
@@ -496,7 +498,12 @@ html:has(dialog[open]){overflow:hidden}
   .index .showcase{display:none}
   .card-title h2 img{max-height:46px}
   .case-hero{aspect-ratio:1/.99}
-  .case-hero img{aspect-ratio:auto;background:none}
+  .case-hero img{
+    width:auto;
+    left:50%;
+    transform:translateX(-50%);
+    object-fit:contain;
+  }
   .privacy-layout{padding-top:16px}
 }
 @media(max-width:600px){
