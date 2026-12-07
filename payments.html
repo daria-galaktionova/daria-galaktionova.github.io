@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Редизайн флоу автоматических выплат — Дарья Галактионова</title>
+  <meta name="description" content="Портфолио Дарьи Галактионовой, продуктового дизайнера.">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body class="payments">
+  <header class="header">
+    <a class="brand" href="index.html"><img class="brand-art" src="brand.svg" alt="Daria Galaktionova"></a>
+    <nav class="desktop-nav" aria-label="Основное меню"><a href="works.html" aria-current="page">Мои работы</a><a href="about.html">Обо&nbsp;мне</a><a href="feedback.html">Фидбек</a></nav>
+    <div class="mobile-controls"><button type="button" class="theme" data-theme aria-label="Тёмная тема" aria-pressed="false"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></span></button><button type="button" data-open aria-label="Открыть меню" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></div>
+  </header>
+  <dialog class="menu" id="menu" aria-label="Меню">
+    <div class="menu-top"><a class="brand" href="index.html"><img class="brand-art" src="brand.svg" alt="Daria Galaktionova"></a><div><button type="button" class="theme" data-theme aria-label="Тёмная тема" aria-pressed="false"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></span></button><button type="button" data-close aria-label="Закрыть меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button></div></div>
+    <nav aria-label="Основное меню"><a href="index.html">Главная</a><a href="works.html" aria-current="page">Мои работы</a><a href="about.html">Обо&nbsp;мне</a><a href="feedback.html">Фидбек</a></nav>
+    <div class="menu-bottom"><a href="https://t.me/Dariagalaktionova91">Telegram</a><a href="https://wa.me/79017823343">WhatsApp</a><a href="mailto:dasha.galaktionova@yandex.ru">Email</a><a class="privacy-link" href="privacy.html">Политика конфиденциальности</a><small>© Дарья Галактионова 2026</small></div>
+  </dialog>
+  <main>
+<article class="case-layout">
+  <div class="case-heading"><a href="works.html" aria-label="Вернуться к проектам"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a><span>О&nbsp;проекте</span></div>
+  <div class="case-screen three-columns">
+    <div class="case-intro">
+      <h1 id="case-overview" tabindex="-1">Редизайн флоу<br class="case-title-break"> автоматических<br class="case-title-break"> выплат</h1>
+      <dl>
+        <dt>О&nbsp;проекте</dt><dd><p>SaaS-платформа — внутренняя система компании, в&nbsp;которой менеджеры работают с&nbsp;авторами: от&nbsp;согласования условий сотрудничества до&nbsp;оплаты их услуг.</p><p>В&nbsp;рамках развития продукта необходимо было интегрировать платформу с&nbsp;Кабинетом выплат — уже существующим сервисом для&nbsp;проведения автоматизированных выплат авторам.</p></dd>
+        <dt>Год</dt><dd>2026</dd>
+        <dt>Моя роль</dt><dd>Продуктовый дизайнер</dd>
+        <dt>Обязанности</dt><dd class="duties"><span>Design</span><span>Research</span><span>Prototyping</span></dd>
+      </dl>
+      <section><h2 id="case-task" tabindex="-1">Задача</h2><p>Первоначальный флоу уже был спроектирован другой командой, но&nbsp;на&nbsp;этапе тестирования с&nbsp;пользователями выяснилось, что работать по&nbsp;нему неудобно, и&nbsp;он усложняет работу менеджеров.</p><p>Моей задачей было провести редизайн существующего сценария, учитывая большое количество бизнес-условий, и&nbsp;сделать путь пользователя более простым и&nbsp;последовательным.</p></section>
+    </div>
+    <div class="case-hero"><img src="case-hero.webp" alt="Мобильный экран «Заявки на оплату»"></div>
+    <div class="case-problem">
+      <section><h2 id="case-problem" tabindex="-1">Проблематика</h2><p>Основными проблемами старого флоу были:</p><ul class="dash-list"><li>Разрозненность данных. Для&nbsp;заполнения данных пользователям приходилось постоянно переключаться между&nbsp;табами.</li><li>Отсутствие своевременной валидации. О&nbsp;незаполненных данных пользователи узнавали уже на&nbsp;этапе формирования заявки, из-за чего им приходилось возвращаться на&nbsp;предыдущие шаги.</li><li>Нарушение последовательности процесса. Сценарий работы с&nbsp;авторами прерывался в&nbsp;середине проекта, хотя проведение выплат должно было стать его завершающим этапом.</li><li>Дублирование функционала. Для&nbsp;двух сценариев проведения выплат (ручного и&nbsp;автоматического) предполагалось создание отдельных разделов, что усложняло интерфейс и&nbsp;увеличивало объём разработки.</li></ul></section>
+      <section><h2 id="case-research" tabindex="-1">Исследование</h2><p>Для&nbsp;начала я погрузилась в&nbsp;бизнес-процесс, изучила существующий флоу и&nbsp;провела небольшие интервью с&nbsp;пользователями. Мне было важно понять, как менеджеры работают с&nbsp;авторами, в&nbsp;какой последовательности выполняют задачи и&nbsp;с&nbsp;какими сложностями сталкиваются.</p><p>На&nbsp;основе полученной информации я пересобрала пользовательский путь с&nbsp;учётом всех бизнес-требований.</p></section>
+    </div>
+  </div>
+  <div class="case-screen case-results three-columns">
+    <section class="case-hypotheses">
+      <h2 id="case-solutions" tabindex="-1">Гипотезы и решения</h2>
+      <p>Чтобы убрать лишние переключения между&nbsp;табами, предложила создать отдельный раздел с&nbsp;единой таблицей, в&nbsp;которой пользователи смогут заполнить все необходимые для&nbsp;выплат данные по&nbsp;авторам.</p>
+      <figure class="case-figure case-data"><figcaption>Раздел с&nbsp;данными для&nbsp;заполнения</figcaption><div class="case-art"><img class="case-original" src="case-data.png" alt="Раздел с данными для заполнения" loading="lazy"></div></figure>
+      <p>Добавила технический этап, на&nbsp;котором автоматически отображаются авторы с&nbsp;незаполненными данными. Теперь пользователи заранее видят, какую информацию необходимо заполнить, вместо того чтобы возвращаться к&nbsp;ней уже на&nbsp;этапе создания заявки.</p>
+      <figure class="case-figure case-authors"><figcaption>Аккордеон с&nbsp;авторами, у&nbsp;которых не&nbsp;заполнены данные</figcaption><div class="case-art"><img class="case-original" src="case-authors.png" alt="Аккордеон с авторами, у которых не заполнены данные" loading="lazy"></div></figure>
+    </section>
+    <div class="case-testing"><p>Пересобрала последовательность этапов работы с&nbsp;авторами. Проведение выплат стало логическим завершением процесса, а&nbsp;не&nbsp;промежуточным действием внутри проекта.</p>
+      <p>Вместо создания отдельных разделов для&nbsp;двух способов оплаты предложила объединить их в&nbsp;одном разделе «Заявки на&nbsp;оплату». Выделила общую логику и&nbsp;переиспользовала функционал там, где это&nbsp;было возможно.</p>
+      <figure class="case-figure case-requests"><figcaption>Единый раздел со&nbsp;всеми заявками на&nbsp;оплату</figcaption><div class="case-art"><img class="case-original" src="case-requests.png" alt="Единый раздел со всеми заявками на оплату" loading="lazy"><span class="case-detail"><img src="case-requests.png" alt=""></span><img class="case-arrow" src="case-arrow.svg" alt=""></div></figure>
+      <section><h2 id="case-testing" tabindex="-1">Тестирование</h2><p>После редизайна провели повторное тестирование с&nbsp;участием пользователей функционала.</p><ul class="dash-list"><li>Пользователи стали успешнее справляться с&nbsp;основной задачей. Метрика TSR (Task Success Rate, успешность выполнения задачи) показывает, какой процент пользователей смог самостоятельно выполнить поставленную задачу. В&nbsp;новом сценарии этот показатель вырос с&nbsp;62% до&nbsp;91%.</li><li>Сократилось время подготовки данных и&nbsp;создания заявки. Объединение данных в&nbsp;одном разделе позволило сократить это&nbsp;время на&nbsp;40% — с&nbsp;15 до&nbsp;9 минут.</li><li>Субъективное удобство нового сценария стало выше. Доля пользователей, оценивших прохождение сценария как простое, выросла с&nbsp;58% до&nbsp;90%.</li></ul></section>
+    </div>
+    <div class="case-outcome"><ul class="dash-list"><li>Пользователям стало проще ориентироваться в&nbsp;интерфейсе. Метрика First Click Success (успешность первого клика) показывает, насколько легко пользователю определить, с&nbsp;чего начать выполнение задачи. Объединение создания заявок на&nbsp;выплату в&nbsp;одном аккордеоне сделало точку входа в&nbsp;сценарий более очевидной.</li><li>Сократилось количество замечаний к&nbsp;функционалу. По&nbsp;итогам сбора обратной связи общее количество замечаний к&nbsp;пользовательскому сценарию сократилось на&nbsp;80% по&nbsp;сравнению с&nbsp;первоначальным решением.</li><li>Сократились затраты на&nbsp;разработку. За&nbsp;счёт объединения двух сценариев выплат и&nbsp;переиспользования функционала, по&nbsp;оценке команды разработки, удалось сэкономить почти две недели работы.</li></ul><section><h2 id="case-outcome" tabindex="-1">Что в итоге?</h2><p>Провела редизайн сложного бизнес-процесса, сохранив все необходимые условия интеграции двух систем.</p><p>Удалось сделать пользовательский путь более последовательным, убрать лишние действия, сократить количество замечаний со&nbsp;стороны пользователей и&nbsp;оптимизировать затраты на&nbsp;разработку.</p></section></div>
+  </div>
+</article></main>
+  
+  <footer id="contacts">
+    <a class="brand" href="index.html"><img class="brand-art" src="brand.svg" alt="Daria Galaktionova"></a>
+    <nav aria-label="Меню в подвале"><a href="index.html">Главная</a><a href="works.html" aria-current="page">Мои работы</a><a href="about.html">Обо&nbsp;мне</a><a href="feedback.html">Фидбек</a></nav>
+    <div class="footer-contacts">
+    <div class="contact-icons">
+      <a href="https://t.me/Dariagalaktionova91" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 11 20-8-4 18-6-5-4 3v-6zm6 2 10-7-6 10"/></svg><img class="footer-mobile-icon" src="footer-telegram.svg" alt="" width="48" height="48"></a>
+      <a href="mailto:dasha.galaktionova@yandex.ru" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><img class="footer-mobile-icon" src="footer-email.svg" alt="" width="48" height="48"></a>
+      <a href="tel:+79017823343" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4c-4 0 2 17 13 18 2 0 4-2 4-4l-5-3-2 2a14 14 0 0 1-6-6l2-2z"/></svg><img class="footer-mobile-icon" src="footer-phone.svg" alt="" width="48" height="48"></a>
+    </div>
+    <small>© Дарья Галактионова 2026</small>
+    </div>
+    <a class="privacy-link" href="privacy.html">Политика конфиденциальности</a>
+  </footer>
+  <nav class="tabbar case-nav" aria-label="Навигация по кейсу"><button class="case-nav-scroll" type="button" data-direction="left" aria-label="Показать предыдущие разделы" aria-controls="case-nav-track" hidden><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button><div class="case-nav-track" id="case-nav-track"><a href="#case-overview" aria-current="location">Описание</a><a href="#case-task">Задача</a><a href="#case-problem">Проблематика</a><a href="#case-research">Исследование</a><a href="#case-solutions">Гипотезы и решения</a><a href="#case-testing">Тестирование</a><a href="#case-outcome">Что в итоге?</a></div><button class="case-nav-scroll" type="button" data-direction="right" aria-label="Показать следующие разделы" aria-controls="case-nav-track" hidden><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></nav>
+  <aside class="cookie-banner" aria-labelledby="cookie-title" hidden>
+    <div><h2 id="cookie-title">Настройки cookie</h2>
+      <p>Сайт сохраняет вашу тему и&nbsp;выбор настроек в&nbsp;браузере. Аналитические сервисы пока не&nbsp;подключены.</p>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" data-consent="off">Без&nbsp;аналитики</button>
+      <button type="button" data-consent="on">Разрешить аналитику</button>
+    </div>
+  </aside>
+</body>
+</html>
