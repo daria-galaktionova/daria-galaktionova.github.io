@@ -20,6 +20,8 @@ themeButtons.forEach(button => button.addEventListener('click', () => {
 }));
 
 const menu = document.getElementById('menu');
+const menuClose = menu.querySelector('[data-close]');
+menuClose.autofocus = true;
 const menuTrigger = document.querySelector('[data-open]');
 const mobile = matchMedia('(max-width: 1050px)');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -51,7 +53,7 @@ function closeMenu() {
   menuAnimation.onfinish = () => menu.close();
 }
 
-menu.querySelector('[data-close]').addEventListener('click', closeMenu);
+menuClose.addEventListener('click', closeMenu);
 menu.addEventListener('cancel', event => {
   event.preventDefault();
   closeMenu();

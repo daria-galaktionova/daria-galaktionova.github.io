@@ -537,7 +537,9 @@ html:has(dialog[open]){overflow:hidden}
   text-align:left;
   font-size:clamp(10px,1vw,15px);
 }
-.utility .utility-privacy,.menu-bottom .privacy-link{font-size:12px;color:var(--muted)}
+.utility .utility-privacy{font-size:12px;color:var(--muted)}
+.menu-bottom small,.menu-bottom .privacy-link{font-size:13px}
+.menu-bottom .privacy-link{order:1;color:var(--ink);text-decoration:none}
 .utility .utility-privacy:hover,.menu-bottom .privacy-link:hover{color:var(--pink)}
 @media(max-width:1050px){
   .case-requests figcaption{font-size:clamp(11px,3vw,16px)}
